@@ -84,7 +84,7 @@ ibuku is available as both a native standalone desktop app (Windows & macOS) and
 
 | Platform | Format | Description | Download / Launch |
 | :--- | :--- | :--- | :--- |
-| **In-Browser** | Web Studio | Runs client-side in Chrome, Edge, Safari, Firefox | [**Launch Online**](https://mwakidenis.github.io/ibuku/app/) |
+| **In-Browser** | Web Studio | Runs client-side in Chrome, Edge, Safari, Firefox | [**Launch Online**](https://authoring-suite.pages.dev/) |
 | **Desktop App** | Windows (`.exe`) & macOS (`.dmg`) | Standalone desktop app — **Pay What You Want ($0+)** | [**Get on SourceForge**](https://sourceforge.net/projects/ibuku-authoring-suite/) |
 
 > [!TIP]
